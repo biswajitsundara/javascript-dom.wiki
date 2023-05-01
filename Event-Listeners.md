@@ -1,28 +1,26 @@
 ## Add event listeners
-<pre>
-&lt;!DOCTYPE html&gt;
-&lt;html&gt;
-&lt;body&gt;
+```js
+<!DOCTYPE html>
+<html>
+  <body>
+    <h1>Add Event Listeners</h1>
 
-&lt;h1&gt;Add Event Listeners&lt;/h1&gt;
+    <label for="fname">First name:</label>
+    <input type="text" id="fname" name="fname" /><br /><br />
+    <label for="lname">Last name:</label>
+    <input type="text" id="lname" name="lname" /><br /><br />
+    <input type="submit" value="Submit" />
 
-  &lt;label for="fname"&gt;First name:&lt;/label&gt;
-  &lt;input type="text" id="fname" name="fname"&gt;&lt;br&gt;&lt;br&gt;
-  &lt;label for="lname"&gt;Last name:&lt;/label&gt;
-  &lt;input type="text" id="lname" name="lname"&gt;&lt;br&gt;&lt;br&gt;
-  &lt;input type="submit" value="Submit"&gt;
+    <p>Enter data in the input box and press enter</p>
 
-
-&lt;p&gt;Enter data in the input box and press enter&lt;/p&gt;
-
-&lt;script&gt;
-const inputField = document.getElementById('fname')
-inputField.addEventListener("keyup", ({ key}) =&gt; {
-   if(key == 'Enter'){
-      alert ('hello');
-    }
-})
-&lt;/script&gt;
-&lt;/body&gt;
-&lt;/html&gt;
-</pre>
+    <script>
+      const inputField = document.getElementById("fname");
+      inputField.addEventListener("keyup", ({ key }) => {
+        if (key == "Enter") {
+          alert("hello");
+        }
+      });
+    </script>
+  </body>
+</html>
+```
